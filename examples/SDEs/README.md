@@ -2,7 +2,9 @@
 
 ## Overview
 
-This module propagates **mean and covariance** of uncertain states through
+This module is a framework for performing **system identification** on **stochastic differential equations**. 
+
+In particular this module propagates **mean and covariance** of uncertain states through
 nonlinear stochastic ordinary differential equations (SDEs) of the form
 
 $$
@@ -407,8 +409,10 @@ A complete working example (Van der Pol oscillator, all four workflows) is in
 
 ## References
 
-1. S. J. Julier and J. K. Uhlmann, "Unscented filtering and nonlinear
+1. J. O'Leary, J. A. Paulson, and A. Mesbah, "Stochastic physics-informed
+   neural networks (SPINN): A moment-matching framework for learning hidden
+   physics within stochastic differential equations," *arXiv preprint
+   arXiv:2109.01621*, 2021.
+2. S. J. Julier and J. K. Uhlmann, "Unscented filtering and nonlinear
    estimation," *Proceedings of the IEEE*, 2004.
-2. M. Raissi, P. Perdikaris, and G. E. Karniadakis, "Physics-informed neural
-   networks," *Journal of Computational Physics*, 2019.
-3. NeuroMANCER documentation: https://github.com/pnnl/neuromancer
+
